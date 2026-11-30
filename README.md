@@ -6,7 +6,7 @@ Un autocliqueur tout doux pour Windows : il clique, appuie sur une touche ou éc
 
 👉 **[Télécharger la dernière version](https://github.com/Ludescamps/autocliqueur-app/releases/latest)** (fichier `Autocliqueur.exe`, rien à installer).
 
-Version actuelle : **v2.9.0**
+Version actuelle : **v2.10.0**
 
 La première fois, Windows peut afficher « Windows a protégé votre ordinateur » : l'appli n'est pas signée (c'est un projet perso). Clique sur **Informations complémentaires** puis **Exécuter quand même**.
 
